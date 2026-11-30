@@ -1,0 +1,120 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.status {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  border: 1px solid currentColor;
+}
+
+.status--open {
+  color: #6ee7a0;
+  border-color: #2d6a4a;
+  background: #0d2818;
+}
+
+.status--connecting {
+  color: #fcd34d;
+  border-color: #854d0e;
+  background: #292107;
+}
+
+.status--closed,
+.status--closing {
+  color: #9ca3af;
+  border-color: #374151;
+  background: #1f2937;
+}
+
+.messages {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-height: 280px;
+  max-height: 50vh;
+  overflow-y: auto;
+  border: 1px solid #2a2f3a;
+  border-radius: 8px;
+  padding: 0.75rem;
+  background: #0c0e12;
+}
+
+.message {
+  margin: 0;
+  padding: 0.5rem 0.65rem;
+  border-radius: 6px;
+  background: #1a1f28;
+  border: 1px solid #2a3140;
+}
+
+.message time {
+  display: block;
+  font-size: 0.7rem;
+  color: #6b7280;
+  margin-bottom: 0.2rem;
+}
+
+.form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.form input {
+  flex: 1;
+  padding: 0.6rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #374151;
+  background: #0c0e12;
+  color: inherit;
+}
+
+.form input:disabled {
+  opacity: 0.5;
+}
+
+.form button {
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #3b82f6;
+  background: #1e3a5f;
+  color: #dbeafe;
+  cursor: pointer;
+}
+
+.form button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.hint {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
+
+.hint code {
+  font-size: 0.8rem;
+  color: #cbd5e1;
+}
